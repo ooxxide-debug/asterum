@@ -1,2 +1,0 @@
-# asterum
-FROM TAIWAN PLLI
